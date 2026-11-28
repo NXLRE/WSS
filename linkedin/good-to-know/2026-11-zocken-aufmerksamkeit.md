@@ -1,6 +1,6 @@
 # Good to know! – Zocken für mehr Aufmerksamkeit?
 
-Status: Entwurf, nicht veröffentlicht · Kategorie: Good to know! (neu) · Bild: `2026-11-zocken-aufmerksamkeit.png` (1080×1350, 4:5, @2x)
+Status: Entwurf, nicht veröffentlicht · Kategorie: Good to know! (neu) · Bucket: Education · Bild: `2026-11-zocken-aufmerksamkeit.png` (1080×1350, 4:5, @2x)
 
 ## Posttext
 
@@ -21,7 +21,7 @@ Was ich daraus mitnehme: Aufmerksamkeit lässt sich vermutlich trainieren – ab
 
 Wie trainiert ihr eure Konzentration im Arbeitsalltag?
 
-#GoodToKnow #Psychologie #Aufmerksamkeit #Konzentration #Gaming
+#GoodToKnow #Education #Aufmerksamkeit #Konzentration #Gaming
 
 ## Quellen
 
