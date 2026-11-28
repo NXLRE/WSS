@@ -1,0 +1,48 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>nxl Robotics – Next Level Robotics</title>
+<meta name="description" content="nxl Robotics bringt Robotik in den Immobilienbetrieb: autonome Reinigung, Drohnen-Fassadenreinigung und Marktscouting für Facility-Technologie.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' role='img' aria-label='nxl Robotics'><rect width='120' height='120' rx='26' style='fill:%231b2b38'/> <defs><linearGradient id='fv' gradientUnits='userSpaceOnUse' x1='0' y1='0' x2='170' y2='0'><stop offset='0' style='stop-color:%23F3E6C8'/><stop offset='1' style='stop-color:%23C9A86A'/></linearGradient></defs><g transform='translate(17.7,37.1) scale(0.457)'><g style='fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:url(%23fv);stroke-width:14'><path d='M12 100 V40 M12 66 C12 49 23 40 37 40 C51 40 62 49 62 66 V100'/> <path d='M84 40 L134 100 M134 40 L84 100'/><path d='M158 22 V100'/></g> <circle cx='109' cy='70' r='11' style='fill:%231b2b38;stroke:url(%23fv);stroke-width:6'/><circle cx='109' cy='70' r='3.2' style='fill:%23C9A86A'/><circle cx='29' cy='70' r='5' style='fill:%23F3E6C8'/><circle cx='45' cy='70' r='5' style='fill:%23F3E6C8'/><g style='fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:%23C9A86A;stroke-width:5'><path d='M168 5 A15 15 0 0 1 168 31'/><path d='M177 -4 A27 27 0 0 1 177 40'/></g></g></svg>"><style>
+:root{--ink:#1b2b38;--gold:#86663A;--cg:#C9A86A;--perl:#F7F2E8;--muted:#5a6b78}*{box-sizing:border-box}
+body{margin:0;font-family:Calibri,"Calibri Light",Carlito,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+a{color:inherit} .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:#1b2b38f2;backdrop-filter:blur(8px)} header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+header svg{height:44px;width:auto} nav a{color:#dfe7ed;text-decoration:none;margin-left:26px;font-size:15px} nav a:hover{color:#F3E6C8}
+.hero{background:#1b2b38;color:#fff;padding:96px 0 110px;position:relative;overflow:hidden}
+.hero h1{font-weight:300;font-size:clamp(34px,5.4vw,60px);line-height:1.1;margin:0 0 22px;max-width:16ch} .hero h1 em{font-style:normal;background:linear-gradient(90deg,#F3E6C8,#C9A86A);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:19px;color:#c6d2db;max-width:56ch;margin:0 0 34px} .btn{display:inline-block;padding:13px 24px;border-radius:999px;background:linear-gradient(90deg,#F3E6C8,#C9A86A);color:#1b2b38;font-weight:700;text-decoration:none}
+.btn.o{background:none;border:1px solid #C9A86A;color:#F3E6C8;margin-left:10px}
+.orb{position:absolute;right:-140px;top:-120px;width:620px;height:620px;border-radius:50%;border:1.5px solid #C9A86A40} .orb.b{right:-40px;top:-20px;width:420px;height:420px}
+section{padding:88px 0} .eyebrow{font-size:13px;letter-spacing:4px;color:var(--gold);text-transform:uppercase;margin:0 0 10px}
+h2{font-weight:300;font-size:clamp(28px,3.6vw,40px);margin:0 0 18px;line-height:1.15} .lead{color:var(--muted);max-width:62ch;font-size:18px;margin:0 0 40px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px} .card{border:1px solid #e6dcc8;border-radius:16px;padding:28px;background:#fff}
+.card h3{margin:14px 0 8px;font-size:21px;font-weight:600} .card p{margin:0;color:var(--muted)} .ic{width:44px;height:44px;border-radius:12px;background:var(--perl);display:grid;place-items:center}
+.ic svg{width:26px;height:26px;fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.perl{background:var(--perl)} .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;counter-reset:s}
+.step{border-top:2px solid var(--cg);padding-top:16px} .step::before{counter-increment:s;content:"0" counter(s);color:var(--gold);font-size:14px;letter-spacing:2px} .step h3{margin:6px 0;font-size:19px;font-weight:600} .step p{margin:0;color:var(--muted)}
+.contact{background:#1b2b38;color:#fff} .contact .lead{color:#c6d2db} .cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px} .cgrid div span{display:block;color:#C9A86A;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+.cgrid a,.cgrid p{font-size:19px;margin:4px 0 0;text-decoration:none;color:#fff}
+footer{background:#14202a;color:#8fa1af;font-size:13px;padding:32px 0} footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+@media (max-width:640px){nav{display:none} .btn.o{margin:12px 0 0} section{padding:64px 0} .hero{padding:64px 0 76px}}
+</style></head><body>
+<header><div class="wrap"><svg class="hl" xmlns="http://www.w3.org/2000/svg" viewBox="0 -14 470 136" role="img" aria-label="nxl Robotics"><defs><linearGradient id="hd" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="170" y2="0"><stop offset="0" style="stop-color:#F3E6C8"/><stop offset="1" style="stop-color:#C9A86A"/></linearGradient></defs><g style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:url(#hd);stroke-width:14"><path d="M12 100 V40 M12 66 C12 49 23 40 37 40 C51 40 62 49 62 66 V100"/>
+<path d="M84 40 L134 100 M134 40 L84 100"/><path d="M158 22 V100"/></g>
+<circle cx="109" cy="70" r="11" style="fill:#1b2b38;stroke:url(#hd);stroke-width:6"/><circle cx="109" cy="70" r="3.2" style="fill:#C9A86A"/><circle cx="29" cy="70" r="5" style="fill:#F3E6C8"/><circle cx="45" cy="70" r="5" style="fill:#F3E6C8"/><g style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:#C9A86A;stroke-width:5"><path d="M168 5 A15 15 0 0 1 168 31"/><path d="M177 -4 A27 27 0 0 1 177 40"/></g>
+<text x="212" y="100" style="font-family:Aller, Calibri, Carlito, Arial, sans-serif;font-weight:300;font-size:66px;fill:#ffffff">Robotics</text></svg><nav><a href="#leistungen">Leistungen</a><a href="#ansatz">Ansatz</a><a href="#kontakt">Kontakt</a></nav></div></header>
+<div class="hero"><div class="orb"></div><div class="orb b"></div><div class="wrap"><p class="eyebrow" style="color:#C9A86A">Next Level Robotics</p>
+<h1>Robotik für den <em>Immobilienbetrieb</em>.</h1><p>nxl Robotics bringt autonome Reinigung, Drohnentechnik und neue Facility-Technologien dorthin, wo sie wirken: in Bestandsimmobilien – geplant, beschafft und betrieben aus einer Hand.</p>
+<a class="btn" href="#kontakt">Gespräch vereinbaren</a><a class="btn o" href="#leistungen">Leistungen ansehen</a></div></div>
+<section id="leistungen"><div class="wrap"><p class="eyebrow">Leistungen</p><h2>Drei Felder, ein Ziel: weniger Aufwand im Betrieb.</h2>
+<p class="lead">Wir verbinden das Asset- und Property-Management-Wissen der nxl RE mit Robotik, die heute einsatzbereit ist.</p><div class="cards">
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="9" rx="3"/><circle cx="8" cy="19" r="1.5"/><circle cx="16" cy="19" r="1.5"/><path d="M9 9V6h6v3M10 13h4"/></svg></div><h3>Autonome Reinigung</h3><p>Ankauf von Reinigungsrobotern und Weitervermietung an Mieter – inklusive Auswahl, Einführung und laufender Betreuung.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M7 7.5l3 3M17 7.5l-3 3M7 16.5l3-3M17 16.5l-3-3"/><rect x="9.5" y="10" width="5" height="4" rx="1"/></svg></div><h3>Drohnen-Fassadenreinigung</h3><p>Fassaden und Glasflächen per Drohne reinigen – mit dem Betreibermodell, das zum Objekt und zum Portfolio passt.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M8.5 11h5M11 8.5v5"/></svg></div><h3>Technologie-Scouting</h3><p>Wir sichten Robotik, KI und Low-Altitude-Lösungen für Facility Management und prüfen, was sich in Ihren Objekten bewährt.</p></div>
+</div></div></section>
+<section id="ansatz" class="perl"><div class="wrap"><p class="eyebrow">Ansatz</p><h2>Vom Business Case bis zum laufenden Betrieb.</h2><div class="steps">
+<div class="step"><h3>Analyse</h3><p>Flächen, Reinigungszyklen und Kosten des Objekts aufnehmen.</p></div>
+<div class="step"><h3>Business Case</h3><p>Betreibermodelle vergleichen – Kauf, Miete oder Dienstleistung.</p></div>
+<div class="step"><h3>Einführung</h3><p>Technik auswählen, Mieter einbinden, Pilot starten.</p></div>
+<div class="step"><h3>Betrieb</h3><p>Leistung überwachen, Modell skalieren, Portfolio ausrollen.</p></div></div></div></section>
+<section id="kontakt" class="contact"><div class="wrap"><p class="eyebrow" style="color:#C9A86A">Kontakt</p><h2>Sprechen wir über Ihr Objekt.</h2>
+<div class="cgrid"><div><span>E-Mail</span><a href="mailto:info@nxl-re.com">info@nxl-re.com</a></div><div><span>Telefon</span><a href="tel:+496946939978">+49 69 46939978</a></div><div><span>Adresse</span><p>Senckenberganlage 21<br>60325 Frankfurt am Main</p></div></div></div></section>
+<footer><div class="wrap"><div>nxl Robotics ist eine Marke der nxl RE GmbH · Senckenberganlage 21 · 60325 Frankfurt am Main</div><div>Geschäftsführer: Stefan Zimmermann, Christoph Wöstefeld · Amtsgericht Frankfurt HRB 131809 · USt-ID DE326092393</div><div><a href="#">Impressum</a> · <a href="#">Datenschutz</a></div></div></footer>
+</body></html>
