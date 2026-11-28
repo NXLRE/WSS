@@ -1,10 +1,10 @@
-# Knowledge Sharing – Interessante Facts: Zocken für mehr Aufmerksamkeit?
+# Good to know! – Zocken für mehr Aufmerksamkeit?
 
-Status: Entwurf, nicht veröffentlicht · Kategorie: Knowledge Sharing (neu) · Bild: `2026-11-zocken-aufmerksamkeit.png` (1080×1350, 4:5, @2x)
+Status: Entwurf, nicht veröffentlicht · Kategorie: Good to know! (neu) · Bild: `2026-11-zocken-aufmerksamkeit.png` (1080×1350, 4:5, @2x)
 
 ## Posttext
 
-💡 Knowledge Sharing – Interessante Facts
+💡 Good to know!
 
 Macht Zocken aufmerksamer?
 
@@ -21,7 +21,7 @@ Was ich daraus mitnehme: Aufmerksamkeit lässt sich vermutlich trainieren – ab
 
 Wie trainiert ihr eure Konzentration im Arbeitsalltag?
 
-#KnowledgeSharing #Psychologie #Aufmerksamkeit #Konzentration #Gaming
+#GoodToKnow #Psychologie #Aufmerksamkeit #Konzentration #Gaming
 
 ## Quellen
 
@@ -38,7 +38,7 @@ Wie trainiert ihr eure Konzentration im Arbeitsalltag?
 - Originalstudie (Fachjournal) nicht selbst geprüft.
 - Zeitungsfoto nicht als Bild verwenden (Urheberrecht); Grafik enthält nur eigene Formulierungen.
 
-## Kategorie „Knowledge Sharing“
+## Kategorie „Good to know!“
 
 Frame-Farben: Zitronengelb #F6D906 (Fläche) · Nachtschwarz #121212 · Lavendel #8B3DFF (Akzentkreis).
 Schriften (Google Fonts): Anton (Headline, Kennzahl) · Instrument Serif (Bezeichnungen) · JetBrains Mono (Labels) · Inter (Fließtext).
