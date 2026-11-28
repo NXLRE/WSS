@@ -40,5 +40,7 @@ Wie trainiert ihr eure Konzentration im Arbeitsalltag?
 
 ## Kategorie „Knowledge Sharing“
 
-Frame-Farben: Schwarz #0E0E10 · Gelb #FFD400 · Lavendel #B9A7F5 · Schrift Inter.
+Frame-Farben: Zitronengelb #F6D906 (Fläche) · Nachtschwarz #121212 · Lavendel #8B3DFF (Akzentkreis).
+Schriften (Google Fonts): Anton (Headline, Kennzahl) · Instrument Serif (Bezeichnungen) · JetBrains Mono (Labels) · Inter (Fließtext).
+Stil angelehnt an eine Instagram-Referenz (emilion.builds): gelbe Fläche, schwere Headline, Farbform überlappt die Headline.
 Leere Vorlage: `frame-vorlage.html` / `frame-vorlage.png` (Texte im HTML ersetzen, mit Playwright bei 1080×1350 rendern).
