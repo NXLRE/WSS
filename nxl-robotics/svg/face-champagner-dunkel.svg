@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -14 502 166" role="img" aria-label="nxl Robotics">
+<defs><linearGradient id="xface" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="170" y2="0"><stop offset="0" style="stop-color:#F3E6C8"/><stop offset="1" style="stop-color:#C9A86A"/></linearGradient></defs><g style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:url(#xface);stroke-width:14"><path d="M12 100 V40 M12 66 C12 49 23 40 37 40 C51 40 62 49 62 66 V100"/>
+<path d="M84 40 L134 100 M134 40 L84 100"/><path d="M158 22 V100"/></g>
+<circle cx="109" cy="70" r="11" style="fill:#1b2b38;stroke:url(#xface);stroke-width:6"/><circle cx="109" cy="70" r="3.2" style="fill:#C9A86A"/><circle cx="29" cy="70" r="5" style="fill:#F3E6C8"/><circle cx="45" cy="70" r="5" style="fill:#F3E6C8"/><g style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:#C9A86A;stroke-width:5"><path d="M168 5 A15 15 0 0 1 168 31"/><path d="M177 -4 A27 27 0 0 1 177 40"/></g>
+<text x="212" y="100" style="font-family:Aller, Calibri, Carlito, Arial, sans-serif;font-weight:300;font-size:66px;fill:#ffffff">Robotics</text>
+<text x="12" y="138" style="font-family:Aller, Calibri, Carlito, Arial, sans-serif;font-size:15px;letter-spacing:5.2px;fill:#9fb3c2">NEXT LEVEL ROBOTICS</text></svg>

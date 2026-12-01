@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="nxl Robotics Signet">
+<rect width="120" height="120" rx="26" style="fill:#1b2b38"/><g transform="translate(26.4,11.7) scale(0.42)"><defs><linearGradient id="xicon" gradientUnits="userSpaceOnUse" x1="30" y1="0" x2="130" y2="225"><stop offset="0" style="stop-color:#C4A266"/><stop offset="1" style="stop-color:#86663A"/></linearGradient></defs>
+<g style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke:url(#xicon);stroke-width:14"><path d="M80 22 V50"/>
+<path d="M45 112 V86 C45 63 60 50 80 50 C100 50 115 63 115 86 V112"/>
+<path d="M40 130 L120 216 M120 130 L40 216"/></g>
+<circle cx="80" cy="13" r="8" style="fill:#C4A266"/>
+<circle cx="67" cy="90" r="6.5" style="fill:#86663A"/><circle cx="93" cy="90" r="6.5" style="fill:#86663A"/>
+<circle cx="80" cy="173" r="12" style="fill:#1b2b38;stroke:url(#xicon);stroke-width:6"/><circle cx="80" cy="173" r="3.5" style="fill:#86663A"/></g></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 150" role="img" aria-label="nxl Robotics">
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="165" y2="0">
+<stop offset="0" stop-color="#00B4C8"/><stop offset="1" stop-color="#3A47D5"/></linearGradient></defs>
+<g fill="none" stroke="url(#g)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 100 V40 M12 66 C12 49 23 40 37 40 C51 40 62 49 62 66 V100"/>
+<path d="M84 40 L134 100 M134 40 L84 100"/>
+<path d="M158 10 V100"/></g>
+<circle cx="109" cy="70" r="11" fill="#ffffff" stroke="url(#g)" stroke-width="6"/>
+<circle cx="109" cy="70" r="3.2" fill="#3A47D5"/>
+<text x="190" y="100" font-family="Aller, Calibri, Carlito, Arial, sans-serif" font-weight="300" font-size="66" fill="#1b2b38" letter-spacing="-0.5">Robotics</text>
+<text x="12" y="138" font-family="Aller, Calibri, Carlito, Arial, sans-serif" font-weight="400" font-size="15" fill="#5a6b78" letter-spacing="5.2">NEXT LEVEL ROBOTICS</text>
+</svg>
